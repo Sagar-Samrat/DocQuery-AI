@@ -1,0 +1,142 @@
+# ================================
+# LLM APIs
+# ================================
+openai
+mistralai
+
+# ================================
+# LangChain
+# ================================
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-mistralai
+langchain-text-splitters
+langchain-chroma
+
+# ================================
+# Vector Database
+# ================================
+chromadb
+faiss-cpu
+
+# ================================
+# Embedding Models
+# ================================
+sentence-transformers
+tiktoken
+
+# ================================
+# Hugging Face
+# ================================
+transformers
+accelerate
+huggingface-hub
+
+# ================================
+# Document Loaders
+# ================================
+pypdf
+pdfplumber
+pymupdf
+unstructured
+python-docx
+python-pptx
+openpyxl
+pandas
+tabulate
+
+# ================================
+# OCR (Optional)
+# ================================
+pytesseract
+Pillow
+
+# ================================
+# HTML Parsing
+# ================================
+beautifulsoup4
+lxml
+
+# ================================
+# Web Crawling
+# ================================
+requests
+httpx
+aiohttp
+
+# ================================
+# Tokenization
+# ================================
+nltk
+spacy
+
+# ================================
+# API Backend
+# ================================
+fastapi
+uvicorn
+python-multipart
+
+# ================================
+# Environment Variables
+# ================================
+python-dotenv
+
+# ================================
+# Data Validation
+# ================================
+pydantic
+
+# ================================
+# Utilities
+# ================================
+numpy
+scikit-learn
+tqdm
+
+# ================================
+# Logging
+# ================================
+loguru
+
+# ================================
+# Caching
+# ================================
+diskcache
+
+# ================================
+# Database (Optional)
+# ================================
+sqlalchemy
+
+# ================================
+# Monitoring
+# ================================
+langsmith
+
+# ================================
+# Streamlit Frontend
+# ================================
+streamlit
+
+# ================================
+# JSON Utilities
+# ================================
+orjson
+
+# ================================
+# Markdown Support
+# ================================
+markdown
+
+# ================================
+# Retry Logic
+# ================================
+tenacity
+
+# ================================
+# Async Support
+# ================================
+anyio
